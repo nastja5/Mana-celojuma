@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    background: #26004d;
+    /*background: linear-gradient(90deg, #490765 0%, rgb(38, 1, 101)100%);*/
+}
+
+.container{
+    display: flex;
+    position: fixed;
+    width: 100%;
+    height: 85px;
+    padding: 0px;
+    margin: 0px;
+    z-index: 10;
+    background: linear-gradient(90deg, #11155839 0%, #4d0081d0 100%);
+    backdrop-filter: blur(4px);
+    align-items: center;
+    overflow-y: hidden;
+    overflow-x: visible;
+}
+
+.container a,
+.container div{
+    margin: 10px;
+    padding: 10px;
+    font-size: 1cqw;
+    color: #ebedf4;
+}
+
+.container .logo{
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+}
+
+.TextImage{
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -450%);
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 6.5rem); 
+    color: #ffffff;
+    text-align: center;
+}
+
+h1{
+    font-size: 3cqw;
+}
+
+.TextAbout{
+    color:white;
+    text-align: center;
+    transform: translate(0%, -60%);
+}
+
