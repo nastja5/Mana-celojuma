@@ -1,6 +1,6 @@
 body{
     margin: 0;
-    background: #26004d;
+    background: #b380e6;
     /*background: linear-gradient(90deg, #490765 0%, rgb(38, 1, 101)100%);*/
 }
 
@@ -53,4 +53,46 @@ h1{
     text-align: center;
     transform: translate(0%, -60%);
 }
+
+.description1 {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 420px 1fr;
+    gap: 32px;
+    margin: 0 40px 50px 200px;
+}
+
+img.pictureDescrip {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: 250px;
+    object-fit: cover;
+    margin-left: 0;
+}
+.description2 {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 420px;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 100px 50px 300px;
+}
+
+
+.description1 p{
+    margin-bottom: 20%;
+}
+.description2 p{
+    margin-bottom: 40%;
+}
+.TitleNamePlace{
+    margin-bottom: 25px;
+}
+
+.avots{
+    margin-left: 160px;
+}
+
+
 
