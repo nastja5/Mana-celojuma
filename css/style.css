@@ -76,8 +76,8 @@ h1{
 
 .carousel {
     position: relative;   /* Чтобы кнопки можно было прикрепить поверх картинок */
-    width: 600px;         /* Ширина окна */
-    height: 400px;        /* Высота окна */
+    width: 40vw;         /* Ширина окна */
+    height: 40vw;        /* Высота окна */
     overflow: hidden;     /* Скрываем всё, что выходит за рамки окна */
     margin: 0 auto;
     border: 1px solid rgb(255, 0, 255);
@@ -130,27 +130,34 @@ h1{
   cursor: pointer;
 }
 
+.TextAbout{
+    color: #fff;
+    text-shadow:
+        0 0 21px #fff,
+        0 0 42px rgb(255, 0, 255),
+        0 0 82px rgb(255, 0, 255),
+        0 0 92px rgb(255, 0, 255);
+    font-size: 1.5vw;
+    text-align: center;
+    transform: translate(0%, -30%);
+}
+
 .TourMap{
+    text-align: center;
     color: white;
     font-size: 1.5vw;
     width: 100%;
-    transform: translate(0%, -10%);
 }
-.MapTitle{
-    text-align: center;
-}
-
 .NamePlaces{
-    padding-left: 30vw;
     display: grid;
     gap: 10px;
-    grid-template-columns: repeat(2, minmax(0, 500px));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 
 .googleMap {
-    width: 70%;
-    height: 600px;
+    width: 70vw;
+    height: 50vw;
     display: block;
     filter: invert(90%) hue-rotate(180deg) brightness(95%) contrast(90%);
     margin: 100px auto 0 auto;
