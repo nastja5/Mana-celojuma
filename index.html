@@ -4,6 +4,8 @@
         <meta charset="UTF-8">
         <title>ceļojums-uz-Japānu</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="js\carousel.js"></script>
+        <script src="js\calculator.js"></script>
         <!--<link rel="icon" href="images/растровый.webp">-->
     </head>
     <body>
@@ -15,7 +17,7 @@
                         <a>Space-beauty</a>
                     </div>
                     <a href="#main-content">Galvenā sadaļa</a>
-                    <a href="#karuselis">Attēlu karuselis</a>
+                    <a href="#karuselis">mapas</a>
                     <a href="#Gallery">Attēlu kolekcija</a>
                     <a href="#footer">Kājene</a>
                 </div>
@@ -36,21 +38,18 @@
             </h2>
         </div>
 
-        
 
+        <div class = "carousel">
+            <div class="ImagesCarousel">
+                <img src="images\cyberpunk-urban-scenery.jpg" alt="Фото 1">
+                <img src="images\cyberpunk-urban-scenery.jpg" alt="Фото 2">
+                <img src="images\cyberpunk-urban-scenery.jpg" alt="Фото 3">
+            </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
+            <button id="prev">&lt;</button>
+            <button id="next">❯</button>
+            <button id="toggle_auto">off</button>
+        </div>
 
 
 
@@ -339,6 +338,31 @@
             </div>
         </section>
 
+        <p>Отели</p>
+        <table>
+            <tr>
+                <th>Параметр</th>
+                <th>Значение</th>
+            </tr>
+            <tr>
+                <td>Цена за штуку (₽)</td>
+                <!-- type="number" разрешает вводить только числа. id нужен, чтобы JS нашёл эту ячейку -->
+                <td><input type="number" id="price" value="0"></td>
+            </tr>
+            <tr>
+                <td>Количество (шт.)</td>
+                <td><input type="number" id="count" value="0"></td>
+            </tr>
+            <tr>
+                <td>Стоимость доставки (₽)</td>
+                <td><input type="number" id="delivery" value="0"></td>
+            </tr>
+            <tr class="result-row">
+                <td>Итого по формуле:</td>
+                <!-- Сюда JavaScript запишет готовый ответ -->
+                <td><span id="total">0</span> ₽</td>
+            </tr>
+        </table>
 
 
 
@@ -347,6 +371,41 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+        
+
+        <div id="footer">
+            <footer class="footer">
+                <div class="footer-img">
+                    <img alt="." src="images\cyberpunk-urban-scenery.jpg">
+                </div>
+                <div class="footer-content">
+                    <p class="MainTextFooter">
+                        <span>Space-beaвапроаптаптататапатпатuty</span><br><br>
+                        Anastasija Minajeva.
+                    </p>
+                    <div class="BoxFooter">
+                        <p>
+                            © 2026 [Space-asasasasasasasasabeauty].<br>
+                            Visas tiesības aizsargātas.<br>
+                        </p>
+                        <p>
+                            Kontaktinformācija:<br>
+                            nastjaminaeva8@gmail.com
+                        </p>
+                    </div>
+                </div>
+            </footer>
+        </div>
         
     </body>
 </html>
