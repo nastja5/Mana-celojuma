@@ -6,6 +6,7 @@
         <link rel="stylesheet" href="css/style.css">
         <script src="js\carousel.js"></script>
         <script src="js\calculator.js"></script>
+        <script src="js\DRY.js"></script>
         <!--<link rel="icon" href="images/растровый.webp">-->
     </head>
     <body>
@@ -75,146 +76,148 @@
         <hr class = "divider">
 
         <h1 class = "CityName">Tokyo</h1>
-        <section class="description1">
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
-            
+        <div id="allDiscriptions">
+            <script>generateDescriptions()</script>
+            <section class="description1">
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
 
 
-            <!--сделать так чтобы куски кода не повторялись, javascript-->
-            <!--сделать источник с сылкой и мб убрать у него класс который не используеться в цсс-->
+                <!--сделать так чтобы куски кода не повторялись, javascript-->
+                <!--сделать источник с сылкой и мб убрать у него класс который не используеться в цсс-->
 
 
 
-            <div>
-                <h2 class ="TitleNamePlace">Yomiuri Land</h2>
-                <p>
-                    крупнейший парк развлечений в Токио, 
-                    расположенный на живописных холмах 
-                    на границе префектур Токио и Канагава 
-                    (примерно в 35–40 минутах езды от 
-                    центрального района Синдзюку). это место менее переполнено
-                    иностранными туристами и позволяет увидеть, как любят отдыхать сами японцы.
-                </p>
-            </div>
+                <div>
+                    <h2 class ="TitleNamePlace">Yomiuri Land</h2>
+                    <p>
+                        крупнейший парк развлечений в Токио, 
+                        расположенный на живописных холмах 
+                        на границе префектур Токио и Канагава 
+                        (примерно в 35–40 минутах езды от 
+                        центрального района Синдзюку). это место менее переполнено
+                        иностранными туристами и позволяет увидеть, как любят отдыхать сами японцы.
+                    </p>
+                </div>
+                
+            </section>
             
-        </section>
-        
-        <section class="description2">
-            <div>
-                <h2 class ="TitleNamePlace">Rootus Nakameguro</h2>
-                <p>
-                    в отличие от тяжелых мясных буфетов, здесь делают ставку на баланс: много сезонной зелени и овощей в сочетании с разными видами мяса (включая свинину, говядину и вагю — формат подачи близок к shabu-shabu / горячему котлу). Это удобная точка, чтобы сытно пообедать или поужинать после прогулки по кофейням и бутикам Накамегуро.
-                </p>
-            </div>
+            <section class="description2">
+                <div>
+                    <h2 class ="TitleNamePlace">Rootus Nakameguro</h2>
+                    <p>
+                        в отличие от тяжелых мясных буфетов, здесь делают ставку на баланс: много сезонной зелени и овощей в сочетании с разными видами мяса (включая свинину, говядину и вагю — формат подачи близок к shabu-shabu / горячему котлу). Это удобная точка, чтобы сытно пообедать или поужинать после прогулки по кофейням и бутикам Накамегуро.
+                    </p>
+                </div>
 
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+            </section>
+            <section class="description1">
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+                <div>
+                    <h2 class ="TitleNamePlace">Shibuya Sky</h2>
+                    <p>
+                        высотный символ современной Сибуи прямо над крупнейшим железнодорожным узлом и знаменитым перекрестком. Главная притягательная точка комплекса — открытая смотровая площадка Shibuya Sky на высоте около 230 метров.
+                    </p>
+                </div>
+                
+            </section>
             
-        </section>
-        <section class="description1">
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
-            
-            <div>
-                <h2 class ="TitleNamePlace">Shibuya Sky</h2>
-                <p>
-                    высотный символ современной Сибуи прямо над крупнейшим железнодорожным узлом и знаменитым перекрестком. Главная притягательная точка комплекса — открытая смотровая площадка Shibuya Sky на высоте около 230 метров.
-                </p>
-            </div>
-            
-        </section>
-        
-        <section class="description2">
-            <div>
-                <h2 class ="TitleNamePlace">Shibuya 109</h2>
-                <p>
-                    десять этажей компактных бутиков с актуальной японской уличной и трендовой одеждой, аксессуарами, обувью и косметикой. Это место с очень плотной, энергичной «девчачьей» и молодежной атмосферой, где мода меняется быстрее, чем успеваешь обойти этажи.
-                </p>
-            </div>
+            <section class="description2">
+                <div>
+                    <h2 class ="TitleNamePlace">Shibuya 109</h2>
+                    <p>
+                        десять этажей компактных бутиков с актуальной японской уличной и трендовой одеждой, аксессуарами, обувью и косметикой. Это место с очень плотной, энергичной «девчачьей» и молодежной атмосферой, где мода меняется быстрее, чем успеваешь обойти этажи.
+                    </p>
+                </div>
 
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+            </section>
+            <section class="description1">
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+                <div>
+                    <h2 class ="TitleNamePlace">Shibuya Parco</h2>
+                    <p>
+                        вместо стандартного молла это многослойное пространство с галереями современного искусства, концепт-сторами, тематическими магазинами по популярным аниме и видеоиграм (включая Nintendo и Pokémon), а в подвальном уровне — колоритным гастро-пространством Chaos Kitchen с барами и уличной едой.
+                    </p>
+                </div>
+                
+            </section>
             
-        </section>
-        <section class="description1">
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
-            
-            <div>
-                <h2 class ="TitleNamePlace">Shibuya Parco</h2>
-                <p>
-                    вместо стандартного молла это многослойное пространство с галереями современного искусства, концепт-сторами, тематическими магазинами по популярным аниме и видеоиграм (включая Nintendo и Pokémon), а в подвальном уровне — колоритным гастро-пространством Chaos Kitchen с барами и уличной едой.
-                </p>
-            </div>
-            
-        </section>
-        
-        <section class="description2">
-            <div>
-                <h2 class ="TitleNamePlace">Cat Cafe MOCHA Harajuku</h2>
-                <p>
-                    гости заходят в просторное помещение с мягкими зонами, полками, игрушками и автоматами с напитками, чтобы почитать, поработать за ноутбуком или пообщаться с кошками. В определенные часы проходит кормление, которое особенно нравится тем, кто хочет понаблюдать за активностью питомцев.
-                </p>
-            </div>
+            <section class="description2">
+                <div>
+                    <h2 class ="TitleNamePlace">Cat Cafe MOCHA Harajuku</h2>
+                    <p>
+                        гости заходят в просторное помещение с мягкими зонами, полками, игрушками и автоматами с напитками, чтобы почитать, поработать за ноутбуком или пообщаться с кошками. В определенные часы проходит кормление, которое особенно нравится тем, кто хочет понаблюдать за активностью питомцев.
+                    </p>
+                </div>
 
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+            </section>
+            <section class="description1">
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+                <div>
+                    <h2 class ="TitleNamePlace">Fleg Harajuku</h2>
+                    <p>
+                        компактное коммерческое здание в самом сердце Харадзюку, в котором под одной крышей собраны небольшие тематические пространства и сервисы — в том числе популярные у туристов форматы общения с необычными животными (например, фенеками).
+                    </p>
+                </div>
+                
+            </section>
             
-        </section>
-        <section class="description1">
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
-            
-            <div>
-                <h2 class ="TitleNamePlace">Fleg Harajuku</h2>
-                <p>
-                    компактное коммерческое здание в самом сердце Харадзюку, в котором под одной крышей собраны небольшие тематические пространства и сервисы — в том числе популярные у туристов форматы общения с необычными животными (например, фенеками).
-                </p>
-            </div>
-            
-        </section>
-        
-        <section class="description2">
-            <div>
-                <h2 class ="TitleNamePlace">рам Мэйдзи / Meiji Jingu</h2>
-                <p>
-                    величественное синтоистское святилище в самом центре Токио, окруженное густым вечнозеленым лесом площадью около 70 гектаров — редкий остров глубокой тишины рядом с шумными Харадзюку и Сибуей.
-                </p>
-            </div>
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
-        </section>
-        <section class="description1">
-            <div>
-                <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
-                <h4 class = "avots">istochnik</h4>
-            </div>
-            
-            <div>
-                <h2 class ="TitleNamePlace">cafe capyba</h2>
-                <p>
-                    формат строится вокруг неспешного наблюдения и общения с этими дружелюбными капибарами в уютной, доброжелательной обстановке. После шумных кварталов Сибуи и Харадзюку это совсем другой ритм города — более локальный и расслабленный.
-                </p>
-            </div>
-        </section>
-
+            <section class="description2">
+                <div>
+                    <h2 class ="TitleNamePlace">рам Мэйдзи / Meiji Jingu</h2>
+                    <p>
+                        величественное синтоистское святилище в самом центре Токио, окруженное густым вечнозеленым лесом площадью около 70 гектаров — редкий остров глубокой тишины рядом с шумными Харадзюку и Сибуей.
+                    </p>
+                </div>
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+            </section>
+            <section class="description1">
+                <div>
+                    <img class = "pictureDescrip" src ="images/cyberpunk-urban-scenery.jpg">
+                    <h4 class = "avots">istochnik</h4>
+                </div>
+                
+                <div>
+                    <h2 class ="TitleNamePlace">cafe capyba</h2>
+                    <p>
+                        формат строится вокруг неспешного наблюдения и общения с этими дружелюбными капибарами в уютной, доброжелательной обстановке. После шумных кварталов Сибуи и Харадзюку это совсем другой ритм города — более локальный и расслабленный.
+                    </p>
+                </div>
+            </section>
+        </div>
         <hr class ="divider">
 
         <div class ="calc">

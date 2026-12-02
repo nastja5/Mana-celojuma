@@ -192,6 +192,19 @@ h1{
     margin-bottom: 10vw;
 }
 
+
+
+img.pictureDescrip {
+    display: block;
+    width: 100vw;
+    max-width: 40vw;
+    height: 35vw;
+    object-fit: cover;
+    margin-left: 0;
+    border: 1px solid rgb(0, 255, 255);
+    box-shadow: 0px 0px 1vw 1vw rgb(0, 255, 255);
+}
+
 .description1 {
     font-size: 2vw;
     color: #fff;
@@ -207,34 +220,11 @@ h1{
     gap: 7vw;
     margin: 0 4vw 50px 6vw;
     text-align: center;
+    order: 0;
 }
 
-img.pictureDescrip {
-    display: block;
-    width: 100vw;
-    max-width: 40vw;
-    height: 35vw;
-    object-fit: cover;
-    margin-left: 0;
-    border: 1px solid rgb(0, 255, 255);
-    box-shadow: 0px 0px 1vw 1vw rgb(0, 255, 255);
-}
-
-.description2 {
-    font-size: 2vw;
-    color: #fff;
-    text-shadow:
-        0 0 4px #fff,
-        0 0 20px rgb(255, 0, 217),
-        0 0 40px rgb(255, 0, 217),
-        0 0 70px rgb(255, 0, 217),
-        0 0 80px rgb(255, 0, 217);
-    display: grid;
-    align-items: center;
-    grid-template-columns: 1fr 40vw;
-    gap: 7vw;
-    margin: 0 4vw 50px 6vw;
-    text-align: center;
+.classreversed{
+    direction: rtl;
 }
 
 .description1 p{
