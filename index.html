@@ -54,18 +54,18 @@
         <hr class = "divider">
 
         <div class="TourMap">
-            <h2>маршрут поездки и места</h2> <!--переименовать более нормальне-->
+            <h1>маршрут поездки и места</h1> <!--переименовать более нормальне-->
             <div class="NamePlaces">
-                <h3>Yomiuri Land</h3>
-                <h3>Rootus Nakameguro</h3>
-                <h3>Shibuya Sky</h3>
-                <h3>Shibuya 109</h3>
-                <h3>Shibuya PARCO</h3>
+                <h2>Yomiuri Land</h2>
+                <h2>Rootus Nakameguro</h2>
+                <h2>Shibuya Sky</h2>
+                <h2>Shibuya 109</h2>
+                <h2>Shibuya PARCO</h2>
 
-                <h3>Cat Cafe MOCHA</h3>
-                <h3>Fleg Harajuku</h3>
-                <h3>Meiji Shrine</h3>
-                <h3>cafe capyba</h3>
+                <h2>Cat Cafe MOCHA</h2>
+                <h2>Fleg Harajuku</h2>
+                <h2>Meiji Shrine</h2>
+                <h2>cafe capyba</h2>
 
             </div>
 
@@ -84,7 +84,7 @@
 
 
             <!--сделать так чтобы куски кода не повторялись, javascript-->
-
+            <!--сделать источник с сылкой и мб убрать у него класс который не используеться в цсс-->
 
 
 
@@ -217,54 +217,61 @@
 
         <hr class ="divider">
 
-        <h1>Отели</h1>
-        <table>
-            <tr>
-                <td>сколько вы будете находиться дней</td>
-                
-                <td><input type="number" id="day" value="0" min="0"></td>
-            </tr>
-            <tr>
-                <td>какой уровень гостинницы</td>
-                <td>
-                    <select id="hotelSelect" name="select">
-                        <option value="35" selected>1 звезда</option>
-                        <option value="41">2 звезды</option>
-                        <option value="68">3 звезды</option>
-                        <option value="288">4 звезды</option>
-                        <option value="116">5 звезды</option>
-                    </select>
-                </td>
-            </tr>
-            <tr class="result-row">
-                <td>= </td>
-                
-                <td><span id="total">0</span>€</td>
-            </tr>
-        </table>
+        <div class ="calc">
+            <h1>цена за пронирование отеля</h1>
+            <table class="table">
+                <tr>
+                    <td>сколько вы будете находиться дней</td>
+
+                    <td><input type="number" id="day" value="0" min="0"></td>
+                </tr>
+                <tr>
+                    <td>какой уровень гостинницы</td>
+                    <td>
+                        <select id="hotelSelect" name="select">
+                            <option value="35" selected>1 звезда</option>
+                            <option value="41">2 звезды</option>
+                            <option value="68">3 звезды</option>
+                            <option value="288">4 звезды</option>
+                            <option value="116">5 звезды</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr class="result-row">
+                    <td>galiga cena</td>
+                    <td><span id="total">0</span>€</td>
+                </tr>
+            </table>
+        </div>
+        
 
 
 
         <hr class ="divider">
 
-        <h1>связаться с нами</h1>
 
 
-        <form>
-            <div>
-                <label for="nameInput">Enter your name: </label>
-                <input type="text" id="name"/>
-            </div>
-            <div>
-                <label for="email">Enter your email: </label>
-                <input type="email" id="email" required />
-            </div>
-            <div>
-                <label for = "text">What the problem?</label>
-                <input type="text" id="name" required /> <!--сделать поле больше-->
-                
-            </div>
-        </form>
+
+        <div class="formsss">
+            <h1>связаться с нами</h1>
+            <form class="form">
+                <div>
+                    <label for="nameInput">Enter your name: </label>
+                    <input type="text" id="name"/>
+                </div>
+                <div>
+                    <label for="email">Enter your email: </label>
+                    <input type="email" id="email" required />
+                </div>
+                <div>
+                    <label for = "text">What the problem?</label>
+                    <textarea id="problemText" name="problem" rows="5" required></textarea>
+                </div>
+                <div class="btn">
+                    <input type="submit" value="отправить" />
+                </div>
+            </form>
+        </div>
 
 
 

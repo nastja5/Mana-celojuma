@@ -7,12 +7,11 @@ html, body {
 }
 
 .divider{
-    border: none;
-    height: 5px;
-    background: rgb(0, 17, 255);
+
+    border: solid rgb(149, 0, 255) 2.5px;
     margin: 10vw 4rem;
     width: auto;
-    box-shadow: 0px 0px 10px 7px rgba(0, 17, 255); 
+    box-shadow: 0px 0px 10px 7px rgb(149, 0, 255); 
 }
 
 header {
@@ -59,16 +58,24 @@ h1{
 }
 
 
-.TextAbout{
+.TextAbout {
+    width: 50%;
+    border: 1px solid rgb(255, 0, 217);
+    box-shadow: 0px 0px 2px 2px rgb(255, 0, 217);
+    border-radius: 10px;
     color: #fff;
     text-shadow:
-        0 0 21px #fff,
-        0 0 42px rgb(255, 0, 255),
-        0 0 82px rgb(255, 0, 255),
-        0 0 92px rgb(255, 0, 255);
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
     font-size: 1.5vw;
     text-align: center;
-    transform: translate(0%, -30%);
+    transform: translate(25vw, -5vw);
+    
+
+    
 }
 
 
@@ -80,8 +87,8 @@ h1{
     height: 40vw;        /* Высота окна */
     overflow: hidden;     /* Скрываем всё, что выходит за рамки окна */
     margin: 0 auto;
-    border: 1px solid rgb(255, 0, 255);
-    box-shadow: 0px 0px 10px 10px rgba(255, 0, 255); 
+    border: 1px solid rgb(0, 255, 255);
+    box-shadow: 0px 0px 10px 10px rgb(0, 255, 255); 
     
 
 
@@ -130,25 +137,22 @@ h1{
   cursor: pointer;
 }
 
-.TextAbout{
-    color: #fff;
-    text-shadow:
-        0 0 21px #fff,
-        0 0 42px rgb(255, 0, 255),
-        0 0 82px rgb(255, 0, 255),
-        0 0 92px rgb(255, 0, 255);
-    font-size: 1.5vw;
-    text-align: center;
-    transform: translate(0%, -30%);
-}
 
 .TourMap{
+    
+    color: #fff;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
     text-align: center;
-    color: white;
     font-size: 1.5vw;
     width: 100%;
 }
 .NamePlaces{
+    
     display: grid;
     gap: 10px;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -161,8 +165,8 @@ h1{
     display: block;
     filter: invert(90%) hue-rotate(180deg) brightness(95%) contrast(90%);
     margin: 100px auto 0 auto;
-    border: 10px solid rgb(255, 0, 255);
-    box-shadow: 0px 0px 15px 15px rgb(255, 0, 255); 
+    border: 1px solid rgb(0, 136, 195);
+    box-shadow: 0px 0px 10px 10px rgb(0, 136, 195); 
 }
 
 
@@ -171,37 +175,66 @@ h1{
 
 
 .CityName{
-    color: white;
+    border: 1px solid rgb(149, 0, 255);
+    box-shadow: 0px 0px 1vw 1vw rgb(149, 0, 255);
+    border-radius: 2vw;
+    width: 25%;
+    transform: translate(150%, 0%);
+    color: #fff;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
     font-size: 5vw;
     text-align: center;
+    margin-bottom: 10vw;
 }
 
 .description1 {
-    color: white;
+    font-size: 2vw;
+    color: #fff;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
     display: grid;
     align-items: center;
-    grid-template-columns: 420px 1fr;
-    gap: 32px;
-    margin: 0 40px 50px 200px;
+    grid-template-columns: 40vw 1fr;
+    gap: 7vw;
+    margin: 0 4vw 50px 6vw;
+    text-align: center;
 }
 
 img.pictureDescrip {
     display: block;
-    width: 100%;
-    max-width: 420px;
-    height: 250px;
+    width: 100vw;
+    max-width: 40vw;
+    height: 35vw;
     object-fit: cover;
     margin-left: 0;
+    border: 1px solid rgb(0, 255, 255);
+    box-shadow: 0px 0px 1vw 1vw rgb(0, 255, 255);
 }
 
 .description2 {
-    color: white;
+    font-size: 2vw;
+    color: #fff;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
     display: grid;
     align-items: center;
-    grid-template-columns: 1fr 420px;
-    gap: 32px;
-    max-width: 1000px;
-    margin: 0 100px 50px 300px;
+    grid-template-columns: 1fr 40vw;
+    gap: 7vw;
+    margin: 0 4vw 50px 6vw;
+    text-align: center;
 }
 
 .description1 p{
@@ -216,8 +249,146 @@ img.pictureDescrip {
 }
 
 .avots{
-    margin-left: 160px;
+    margin-left: 15vw;
+    margin-right: 15vw;
 }
+
+.calc{
+    font-size: 2vw;
+    width: 50%;
+    transform: translate(35%, 0%);
+    border: 1px solid rgb(255, 0, 217);
+    box-shadow: 0px 0px 1vw 1vw rgb(255, 0, 217);
+    padding: 4vw;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #fff;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
+    gap: 4vw;
+}
+
+.table {
+    
+    width: 45vw; /* Чтобы таблица не прилипала к краям */
+    margin: 0 auto; /* Центрируем таблицу */
+    border-collapse: collapse; /* Убираем двойные зазоры между ячейками */
+    background: black;
+    border: 1px solid rgb(149, 0, 255);
+    box-shadow: 0px 0px 0.5vw 0.5vw rgb(149, 0, 255);
+}
+
+.table td {
+    
+    padding: 1.5vw;
+    border: 1px solid rgb(149, 0, 255);
+    box-shadow: 0px 0px 0.5vw 0.5vw rgb(149, 0, 255);
+    text-align: center;
+}
+
+/* Стилизуем белые поля ввода под неоновый дизайн */
+.table input, 
+.table select {
+    width: 85%;
+    padding: 8px 12px;
+    background-color: black;
+    color: #fff;
+    border: 1px solid rgb(0, 255, 255);
+    box-shadow: 0px 0px 0.2vw 0.2vw rgb(0, 255, 255);
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.table input:focus, 
+.table select:focus {
+    box-shadow: 0px 0px 0.7vw 0.7vw rgb(0, 255, 255);
+}
+
+
+
+
+
+
+.formsss{
+    font-size: 3vw;
+    width: 50%;
+    transform: translate(35%, 0%);
+    border: 1px solid rgb(255, 0, 217);
+    box-shadow: 0px 0px 1vw 1vw rgb(255, 0, 217);
+    padding: 4vw;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #fff;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 20px rgb(255, 0, 217),
+        0 0 40px rgb(255, 0, 217),
+        0 0 70px rgb(255, 0, 217),
+        0 0 80px rgb(255, 0, 217);
+    gap: 4vw;
+    margin-bottom: 8vw;
+}
+
+.form {
+    width: 45vw;
+    margin: 0 auto;
+    background: black;
+    border: 1px solid rgb(149, 0, 255);
+    box-shadow: 0px 0px 0.5vw 0.5vw rgb(149, 0, 255);
+}
+
+.form div {
+    padding: 1.5vw;
+    border: 1px solid rgb(149, 0, 255);
+    box-shadow: 0px 0px 0.5vw 0.5vw rgb(149, 0, 255);
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5vw;
+}
+
+.form label {
+    width: 35%;
+    text-align: left;
+    font-size: 1.2rem;
+}
+
+.form input, .form textarea {
+    width: 60%;
+    padding: 8px 12px;
+    background-color: black;
+    color: #fff;
+    border: 1px solid rgb(0, 255, 255);
+    box-shadow: 0px 0px 0.2vw 0.2vw rgb(0, 255, 255);
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Чтобы padding не ломал общую ширину в 60% */
+}
+
+.form input:focus, 
+.form textarea:focus {
+    box-shadow: 0px 0px 0.7vw 0.7vw rgb(0, 255, 255);
+}
+
+.form .btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
 
 
 
