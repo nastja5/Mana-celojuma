@@ -1,4 +1,4 @@
-function generateDescriptions(){
+function generateForm(){
 
     const bookingForm = document.querySelector('#bookingForm');
     const nameInput = document.querySelector('#name');
