@@ -1,15 +1,14 @@
 function generateForm(){
-
     const bookingForm = document.querySelector('#bookingForm');
     const nameInput = document.querySelector('#name');
     const emailInput = document.querySelector('#email');
     const TextInput = document.querySelector('#problemText');
 
     bookingForm.addEventListener('submit', (event) => {
-        // 1. Apturam standarta formas pārlādi!
+        
         event.preventDefault();
         let isValid = true;
-        // 2. Vārda pārbaude (nedrīkst būt tukšs un īsāks par 2 simboliem)
+        
         const nameValue = nameInput.value.trim();
         const nameError = document.querySelector('#name-error');
 
@@ -21,7 +20,7 @@ function generateForm(){
             nameError.textContent = "";
             nameInput.classList.remove('input-error');
         }
-        // 3. E-pasta pārbaude ar regulāro izteiksmi (RegEx)
+        
         const emailValue = emailInput.value.trim();
         const emailError = document.querySelector('#email-error');
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -34,8 +33,6 @@ function generateForm(){
             emailError.textContent = "";
             emailInput.classList.remove('input-error');
         }
-
-
         const textValue = TextInput.value.trim();
         const TextError = document.querySelector('#text-error')
         const onlySpacesPattern = /^\s*$/;
@@ -48,7 +45,6 @@ function generateForm(){
             TextError.textContent = "";
             TextInput.classList.remove('input-error');
         }
-        // 4. Ja viss ir pareizi, sūtām datus tālāk!
         if (isValid) {
             bookingForm.reset();
         }

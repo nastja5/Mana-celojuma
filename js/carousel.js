@@ -52,5 +52,5 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }, 2000);
 
-    window.addEventListener("resize", updateCarousel);
+    window.addEventListener("resize", moveImagesCarousel);
 });

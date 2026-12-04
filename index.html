@@ -8,171 +8,177 @@
         <script src="js\calculator.js"></script>
         <script src="js\DRY.js"></script>
         <script src="js\form.js"></script>
-        <!--<link rel="icon" href="images/растровый.webp">-->
+        <link rel="icon" href="images/6211139_3215946(1).jpg">
     </head>
     <body>
         <header>
             <nav>
                 <div class="container">
                     <div class="logo">
-                        <img alt="." src="images/cyberpunk-urban-scenery.jpg" height="75">
-                        <a>ceļojums-uz-Japānu</a>
+                        <img alt="https://www.magnific.com/ru/free-vector/tokyo-city-lettering_6211139.htm#fromView=keyword&page=1&position=1&uuid=bc3a46d5-5c57-4ff5-8fc5-2e20bef5a0c3&track=ais_hybrid&query=%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9+%D0%BD%D0%B5%D0%BE%D0%BD" src="images/6211139_3215946(1).jpg" height="75">
+                        <a href="#main-content">Ceļojums Japānu</a>
                     </div>
-                    <a href="#main-content">Galvenā sadaļa</a>
-                    <a href="#karuselis">mapas</a>
-                    <a href="#Gallery">Attēlu kolekcija</a>
-                    <a href="#footer">Kājene</a>
+                    <a href="#karuselis">Attēlu kolekcija</a>
+                    <a href="#karte">Maršruts</a>
+                    <a href="#apraksts">Vietu apraksts</a>
+                    <a href="#kalk">Viesnīcas kalkulators</a>
+                    <a href="#form">Uzdot jautājumu</a>
                 </div>
             </nav>
         </header>
-        <div class="mainImage">
-            <img src="images\cyberpunk-urban-scenery.jpg" width="100%">
-            <p class="TextImage">Сeļojums uz Japānu</p>
-        </div>
-        <div class ="TextAbout">
+        <main>
+            <section>
+                <div class="mainImage" id="main-content">
+                    <img src="images\cyberpunk-urban-scenery.jpg" width="100%" alt="https://www.magnific.com/ru/free-ai-image/cyberpunk-urban-scenery_60201746.htm#fromView=search&page=2&position=6&uuid=5fb5cdc5-3c77-433f-acd1-f2e560c98db6&track=ais_hybrid&query=%D1%8F%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F+%D0%BD%D0%B5%D0%BE%D0%BD+%D0%B3%D0%BE%D1%80%D0%BE%D0%B4">
+                    <p class="TextImage">Ceļojums&nbsp;uz&nbsp;Japānu</p>
+                </div>
+            </section>
+            
+            <section>
+                <article class ="TextAbout">
+                    <h2>
+                        Izplānojiet savu perfekto ceļojumu uz Tokiju.
+                        Zemāk ir sniegts detalizēts maršruts
+                        ar fotoattēliem un galveno vietu aprakstiem,
+                        kas palīdzēs jums iepriekš iejusties pilsētas
+                        atmosfērā. Varat arī aprēķināt savu viesnīcas
+                        budžetu un uzdot mums jebkādus jautājumus
+                        par savu ceļojumu.
+                    </h2>
+                </article>
+            </section>
 
-            <h2>
-                Izplānojiet savu perfekto ceļojumu uz Tokiju.<br>
-                Zemāk ir sniegts detalizēts maršruts<br>
-                ar fotoattēliem un galveno vietu aprakstiem,<br>
-                kas palīdzēs jums iepriekš iejusties pilsētas<br>
-                atmosfērā. Varat arī aprēķināt savu viesnīcas<br>
-                budžetu un uzdot mums jebkādus jautājumus<br>
-                par savu ceļojumu.
-            </h2>
-        </div>
+            <section>
+                <div class = "carousel" id="karuselis">
+                    <div class="ImagesCarousel">
+                        <img src="images/e004_6.jpg" alt="https://www.stanley-electric.com/en/products/casestudy/detail/e004.html">
+                        <img src="images/hatsumode-2.jpg" alt="https://blog.gaijinpot.com/hatsumode-meiji-jingu/">
+                        <img src="images/Tokio-15-1024x1279.jpg" alt="https://knife.media/liam-wong/">
+                        <img src="images/e004_13.jpg" alt="https://www.stanley-electric.com/en/products/casestudy/detail/e004.html">
+                        <img src="images/Shinjuku-Roppongi-Mori-Tower-7.webp" alt="https://www.trotop.be/en/discover-shinjuku-roppongi/">
+                        <img src="images/Shibuya-Sky.webp" alt="Shibuya-Sky">
+                    </div>
+                    <button id="prev">&lt;</button>
+                    <button id="next">❯</button>
+                    <button id="toggle_auto">off</button>
+                </div>
+            </section>
+            <hr class = "divider">
 
+            <section>
+                <div class="TourMap" id="karte">
+                    <h1>ceļojuma maršruts un vietas</h1>
+                    <div class="NamePlaces">
+                        <h2>Yomiuri Land</h2>
+                        <h2>Rootus Nakameguro</h2>
+                        <h2>Shibuya Sky</h2>
+                        <h2>Shibuya 109</h2>
+                        <h2>Shibuya PARCO</h2>
+                        <h2>Cat Cafe MOCHA</h2>
+                        <h2>Fleg Harajuku</h2>
+                        <h2>Meiji Shrine</h2>
+                        <h2>cafe capyba</h2>
+                    </div>
+                    <iframe class="googleMap" src="https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d103720.68395180392!2d139.5822276219789!3d35.67031942507061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e2!4m5!1s0x6018fa887471f1f7%3A0xe782eba55f33f953!2zWW9taXVyaSBMYW5kLCAxLTQwMTUtMSBZYW5va3VjaGksIFRhbWEgV2FyZCwgSW5hZ2ksIFRva3lvIDIwNi04NzI1LCDQr9C_0L7QvdC40Y8!3m2!1d35.6239151!2d139.5181336!4m5!1s0x60188b49ab188e2d%3A0xb9715fbba54910ee!2zUm9vdHVzIE5ha2FtZWd1cm8sIDItY2jFjW1lLTEyIEthbWltZWd1cm8sIE1lZ3VybyBDaXR5LCBUb2t5byAxNTMtMDA1MSwg0K_Qv9C-0L3QuNGP!3m2!1d35.6427311!2d139.69873579999998!4m5!1s0x60188b59a061d981%3A0x29f305067b8e70b7!2zMi1jaMWNbWUtMjQtMTIgU2hpYnV5YSwgVG9reW8gMTUwLTYxNDUsINCv0L_QvtC90LjRjw!3m2!1d35.657910199999996!2d139.7040796!4m5!1s0x60188ca9cd6c1c87%3A0x55a2a75ba417e072!2zU2hpYnV5YSAxMDksIDIgQ2hvbWUtMjktMSBEb2dlbnpha2EsIFNoaWJ1eWEsIFRva3lvIDE1MC0wMDQzLCDQr9C_0L7QvdC40Y8!3m2!1d35.6595771!2d139.698728!4m5!1s0x60188ca8e2fe2173%3A0x1adbb1909538391b!2zU2hpYnV5YSBQYXJjbywg5riL6LC344OR44Or44Kz44O744OS44Ol44O844Oq44OD44Kv44OT44OrIEIxLTEw6ZqOIDE1LTEgVWRhZ2F3YWNobywgU2hpYnV5YSwgVG9reW8gMTUwLTgzNzcsINCv0L_QvtC90LjRjw!3m2!1d35.662048399999996!2d139.6987767!4m5!1s0x60188cbaccf23539%3A0xaeef1a483d1a7b50!2zQ2F0IENhZmUgTU9DSEEgSGFyYWp1a3UsIOOCr-ODreOCueOCouODmeODi-ODpeODvOWOn-WuvyA0RiAxIENob21lLTE0LTI1IEppbmd1bWFlLCBTaGlidXlhLCBUb2t5byAxNTAtMDAwMSwg0K_Qv9C-0L3QuNGP!3m2!1d35.6699929!2d139.70304389999998!4m5!1s0x60188cbb34de9b31%3A0x2ecc2d8231dc33e2!2zRmxlZyBIYXJhanVrdSwgMS1jaMWNbWUtOSBKaW5nxattYWUsIFNoaWJ1eWEsIFRva3lvIDE1MC0wMDAxLCDQr9C_0L7QvdC40Y8!3m2!1d35.6707045!2d139.7049846!4m5!1s0x60188cc90c94f1d9%3A0xa5ff209af7e4ff3!2zMS0xIFlveW9naWthbWl6b25vY2jFjSwgU2hpYnV5YSwgVG9reW8gMTUxLTAwNTIsINCv0L_QvtC90LjRjw!3m2!1d35.6794552!2d139.6976204!4m5!1s0x60188ffb05ce722b%3A0x15433a48ee4af1fe!2zY2FmZSBjYXB5YmEsIDEgQ2hvbWUtMzEtMyBIaWdhc2hpbXVrb2ppbWEsIFN1bWlkYSBDaXR5LCBUb2t5byAxMzEtMDAzMiwg0K_Qv9C-0L3QuNGP!3m2!1d35.7199925!2d139.8143766!5e0!3m2!1sru!2slv!4v1796025836954!5m2!1sru!2slv" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </section>
 
-        <div class = "carousel">
-            <div class="ImagesCarousel">
-                <img src="images\cyberpunk-urban-scenery.jpg" alt="Фото 1">
-                <img src="images\cyberpunk-urban-scenery.jpg" alt="Фото 2">
-                <img src="images\cyberpunk-urban-scenery.jpg" alt="Фото 3">
-            </div>
+            <hr class = "divider">
 
-            <button id="prev">&lt;</button>
-            <button id="next">❯</button>
-            <button id="toggle_auto">off</button>
-        </div>
-
-        <hr class = "divider">
-
-        <div class="TourMap">
-            <h1>маршрут поездки и места</h1> <!--переименовать более нормальне-->
-            <div class="NamePlaces">
-                <h2>Yomiuri Land</h2>
-                <h2>Rootus Nakameguro</h2>
-                <h2>Shibuya Sky</h2>
-                <h2>Shibuya 109</h2>
-                <h2>Shibuya PARCO</h2>
-
-                <h2>Cat Cafe MOCHA</h2>
-                <h2>Fleg Harajuku</h2>
-                <h2>Meiji Shrine</h2>
-                <h2>cafe capyba</h2>
-
-            </div>
-
-            <iframe class="googleMap" src="https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d103720.68395180392!2d139.5822276219789!3d35.67031942507061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e2!4m5!1s0x6018fa887471f1f7%3A0xe782eba55f33f953!2zWW9taXVyaSBMYW5kLCAxLTQwMTUtMSBZYW5va3VjaGksIFRhbWEgV2FyZCwgSW5hZ2ksIFRva3lvIDIwNi04NzI1LCDQr9C_0L7QvdC40Y8!3m2!1d35.6239151!2d139.5181336!4m5!1s0x60188b49ab188e2d%3A0xb9715fbba54910ee!2zUm9vdHVzIE5ha2FtZWd1cm8sIDItY2jFjW1lLTEyIEthbWltZWd1cm8sIE1lZ3VybyBDaXR5LCBUb2t5byAxNTMtMDA1MSwg0K_Qv9C-0L3QuNGP!3m2!1d35.6427311!2d139.69873579999998!4m5!1s0x60188b59a061d981%3A0x29f305067b8e70b7!2zMi1jaMWNbWUtMjQtMTIgU2hpYnV5YSwgVG9reW8gMTUwLTYxNDUsINCv0L_QvtC90LjRjw!3m2!1d35.657910199999996!2d139.7040796!4m5!1s0x60188ca9cd6c1c87%3A0x55a2a75ba417e072!2zU2hpYnV5YSAxMDksIDIgQ2hvbWUtMjktMSBEb2dlbnpha2EsIFNoaWJ1eWEsIFRva3lvIDE1MC0wMDQzLCDQr9C_0L7QvdC40Y8!3m2!1d35.6595771!2d139.698728!4m5!1s0x60188ca8e2fe2173%3A0x1adbb1909538391b!2zU2hpYnV5YSBQYXJjbywg5riL6LC344OR44Or44Kz44O744OS44Ol44O844Oq44OD44Kv44OT44OrIEIxLTEw6ZqOIDE1LTEgVWRhZ2F3YWNobywgU2hpYnV5YSwgVG9reW8gMTUwLTgzNzcsINCv0L_QvtC90LjRjw!3m2!1d35.662048399999996!2d139.6987767!4m5!1s0x60188cbaccf23539%3A0xaeef1a483d1a7b50!2zQ2F0IENhZmUgTU9DSEEgSGFyYWp1a3UsIOOCr-ODreOCueOCouODmeODi-ODpeODvOWOn-WuvyA0RiAxIENob21lLTE0LTI1IEppbmd1bWFlLCBTaGlidXlhLCBUb2t5byAxNTAtMDAwMSwg0K_Qv9C-0L3QuNGP!3m2!1d35.6699929!2d139.70304389999998!4m5!1s0x60188cbb34de9b31%3A0x2ecc2d8231dc33e2!2zRmxlZyBIYXJhanVrdSwgMS1jaMWNbWUtOSBKaW5nxattYWUsIFNoaWJ1eWEsIFRva3lvIDE1MC0wMDAxLCDQr9C_0L7QvdC40Y8!3m2!1d35.6707045!2d139.7049846!4m5!1s0x60188cc90c94f1d9%3A0xa5ff209af7e4ff3!2zMS0xIFlveW9naWthbWl6b25vY2jFjSwgU2hpYnV5YSwgVG9reW8gMTUxLTAwNTIsINCv0L_QvtC90LjRjw!3m2!1d35.6794552!2d139.6976204!4m5!1s0x60188ffb05ce722b%3A0x15433a48ee4af1fe!2zY2FmZSBjYXB5YmEsIDEgQ2hvbWUtMzEtMyBIaWdhc2hpbXVrb2ppbWEsIFN1bWlkYSBDaXR5LCBUb2t5byAxMzEtMDAzMiwg0K_Qv9C-0L3QuNGP!3m2!1d35.7199925!2d139.8143766!5e0!3m2!1sru!2slv!4v1796025836954!5m2!1sru!2slv" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-
-        <hr class = "divider">
-
-        <h1 class = "CityName">Tokyo</h1>
-
-        <div id="allDiscriptions">
-            <script>
-                generateDescriptions();
-            </script>
-        </div>
-
-        <hr class ="divider">
-
-        <div class ="calc">
-            <h1>цена за пронирование отеля</h1>
-            <table class="table">
-                <tr>
-                    <td>сколько вы будете находиться дней</td>
-
-                    <td><input type="number" id="day" value="0" min="0"></td>
-                </tr>
-                <tr>
-                    <td>какой уровень гостинницы</td>
-                    <td  >
-                        <select id="hotelSelect" name="select">
-                            <option value="35" selected>1 звезда</option>
-                            <option value="41">2 звезды</option>
-                            <option value="68">3 звезды</option>
-                            <option value="288">4 звезды</option>
-                            <option value="116">5 звезды</option>
-                        </select>
-                    </td>
-                </tr>
-                <tr class="result-row">
-                    <td>galiga cena</td>
-                    <td><span id="total">0</span>€</td>
-                </tr>
-            </table>
-        </div>
-        
-
-
-
-        <hr class ="divider">
-
-
-
-
-        <div class="formsss"><!--имя класса поменять и добавить мейн в документ--> 
-            <h1>связаться с нами</h1>
-            <form class="form" id="bookingForm" novalidate>
+            <section>
+                <h1 class = "CityName" id="apraksts">Tokyo</h1>
                 
-                <div>
-                    <label for="name">Enter your name:</label>
-                    <div class="input-group">
-                        <input type="text" id="name">
-                        <span id="name-error"></span>
-                    </div>
-                </div>
-
-                <div>
-                    <label for="email">Enter your email: </label>
-                    <div class="input-group">
-                        <input type="email" id="email" name="email" required />
-                        <small id="email-error"></small>
-                    </div>
-                </div>
-
-                <div>
-                    <label for = "text">What the problem?</label>
-                    <div class="input-group">
-                        <textarea id="problemText" name="problem" rows="5" required></textarea>
-                        <small id="text-error"></small>
-                    </div>
-                </div>
-                
-                <div class="btn">
-                    <button type="submit">submit</button>
+                <div id="allDiscriptions">
                     <script>
-                        generateForm();
+                        generateDescriptions();
                     </script>
                 </div>
-            </form>
-        </div>
+            </section>
 
+            <hr class ="divider">
+
+            <section>
+                <div class ="calc" id="kalk">
+                    <h1>Cena par viesnīcas nosēšanos</h1>
+                    <table class="table">
+                        <tr>
+                            <td>Cik dienas jūs paliksiet?</td>
+                            <td><input type="number" id="day" value="0" min="0"></td>
+                        </tr>
+                        <tr>
+                            <td>Kāda līmeņa viesnīcu vēlaties?</td>
+                            <td  >
+                                <select id="hotelSelect" name="select">
+                                    <option value="35" selected>1 zvaigznes</option>
+                                    <option value="41">2 zvaigznes</option>
+                                    <option value="68">3 zvaigznes</option>
+                                    <option value="288">4 zvaigznes</option>
+                                    <option value="116">5 zvaigznes</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr class="result-row">
+                            <td>galiga cena</td>
+                            <td><span id="total">0</span>€</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+
+            <hr class ="divider">
+
+            <section>
+                <div class="Formas" id="form">
+                    <h1>Sazinieties ar mums</h1>
+                    <form class="form" id="bookingForm" novalidate>
+                    
+                        <div>
+                            <label for="name">Ievadiet savu vārdu:</label>
+                            <div class="input-group">
+                                <input type="text" id="name">
+                                <span id="name-error"></span>
+                            </div>
+                        </div>
+                    
+                        <div>
+                            <label for="email">Ievadiet savu epastu: </label>
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required />
+                                <small id="email-error"></small>
+                            </div>
+                        </div>
+                    
+                        <div>
+                            <label for = "text">Kāda ir problēma?</label>
+                            <div class="input-group">
+                                <textarea id="problemText" name="problem" rows="5" required></textarea>
+                                <small id="text-error"></small>
+                            </div>
+                        </div>
+                    
+                        <div class="btn">
+                            <button type="submit">iesniegt</button>
+                            <script>
+                                generateForm();
+                            </script>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
         <div id="footer">
             <footer class="footer">
                 <div class="footer-img">
-                    <img alt="." src="images\ddbefc372850d0a98ac31258ac6eb3ab.jpg">
+                    <img alt="https://ru.pinterest.com/pin/966092557579303123/" src="images\ddbefc372850d0a98ac31258ac6eb3ab.jpg">
                 </div>
                 <div class="footer-content">
                     <p class="MainTextFooter">
-                        <span>ceļojums-uz-Japānu</span><br><br>
+                        Ceļojums Japanu</span><br>
                         Anastasija Minajeva.
                     </p>
                     <div class="BoxFooter">
                         <p>
-                            © 2026 [ceļojums-uz-Japānu].<br>
+                            © 2026 [CUJapanu].<br>
                             Visas tiesības aizsargātas.<br>
                         </p>
                         <p>
@@ -183,6 +189,5 @@
                 </div>
             </footer>
         </div>
-        
     </body>
 </html>

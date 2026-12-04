@@ -34,7 +34,5 @@ function generateDescriptions(){
                     </div>
                 </section>`
     }
-
     idElement.innerHTML = descriptions_code;
-
 }

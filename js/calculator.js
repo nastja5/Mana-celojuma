@@ -6,19 +6,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function calculate() {
 
-        const days = Math.max(0, Number(dayInput.value)); //?
+        const days = Math.max(0, Number(dayInput.value));
         const hotelPrice = Number(hotelSelect.value);
-
-        
         const result = days * hotelPrice;
-
         totalSpan.textContent = result;
     }
 
     dayInput.addEventListener('input', calculate);
     hotelSelect.addEventListener('change', calculate);
     calculate();
-    
-    
-    window.addEventListener("resize", updateCarousel);
 });
